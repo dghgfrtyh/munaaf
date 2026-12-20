@@ -1,500 +1,37 @@
-
+  <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>VIP MARATHI TRADER</title>
-
-<meta name="description" content="Join King of Nifty for free daily Nifty & BankNifty analysis.">
-
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061710">
+<title>TRADE WITH MUNAAF</title>
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-    font-family:Arial,Segoe UI,sans-serif;
-    background:#f7f9fc;
-    color:#151525;
-}
-
-.container{
-    width:100%;
-    max-width:440px;
-    margin:auto;
-    padding:22px 10px;
-    text-align:center;
-}
-
-
-/* Online Bar */
-
-.online{
-    display:inline-flex;
-    align-items:center;
-    gap:6px;
-    background:#e8f5e9;
-    color:#218739;
-    padding:6px 14px;
-    border-radius:30px;
-    font-size:11px;
-    font-weight:bold;
-}
-
-.dot{
-    width:7px;
-    height:7px;
-    background:#22c55e;
-    border-radius:50%;
-}
-
-
-/* Profile */
-
-.profile{
-    width:100px;
-    height:100px;
-    border-radius:50%;
-    margin:18px auto 8px;
-    overflow:hidden;
-    border:3px solid white;
-    box-shadow:0 4px 15px #ddd;
-}
-
-.profile img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-}
-
-
-/* Title */
-
-h1{
-    font-size:20px;
-    margin:8px 0 3px;
-    font-weight:800;
-}
-
-.tag{
-    color:#0066ff;
-    font-weight:bold;
-    font-size:12px;
-}
-
-
-/* Rating */
-
-.rating{
-    margin:10px;
-    color:#ff9800;
-    font-size:16px;
-}
-
-.rating small{
-    color:#777;
-    font-size:11px;
-}
-
-
-/* Buttons */
-
-.btn{
-    position:relative;
-    display:block;
-
-    width:100%;
-    max-width:420px;
-
-    margin:14px auto;
-
-    overflow:hidden;
-
-    background:linear-gradient(
-        135deg,
-        #0066ff,
-        #004dcc
-    );
-
-    color:white;
-
-    padding:18px 8px;
-
-    border-radius:11px;
-
-    text-decoration:none;
-
-    font-weight:bold;
-    font-size:13px;
-
-    white-space:nowrap;
-
-    box-shadow:
-        0 4px 12px #b8d0ff;
-}
-
-
-/* Sliding Light */
-
-.btn::after{
-    content:"";
-
-    position:absolute;
-
-    top:0;
-    left:-100%;
-
-    width:45%;
-    height:100%;
-
-    background:linear-gradient(
-        90deg,
-        transparent,
-        rgba(255,255,255,0.75),
-        transparent
-    );
-
-    transform:skewX(-20deg);
-
-    animation:buttonLight 2s infinite;
-}
-
-@keyframes buttonLight{
-
-    0%{
-        left:-100%;
-    }
-
-    45%{
-        left:120%;
-    }
-
-    100%{
-        left:120%;
-    }
-
-}
-
-
-/* Stats */
-
-.stats{
-    display:flex;
-    gap:7px;
-    margin:14px 0;
-}
-
-.card{
-    flex:1;
-    background:white;
-    padding:11px 4px;
-    border-radius:11px;
-    box-shadow:0 2px 7px #eee;
-    font-size:11px;
-}
-
-.number{
-    color:#0066ff;
-    font-size:17px;
-    font-weight:bold;
-    margin-bottom:2px;
-}
-
-
-/* Content */
-
-.heading{
-    font-size:15px;
-    font-weight:bold;
-    line-height:1.4;
-}
-
-.heading span{
-    color:#0066ff;
-}
-
-.sub{
-    color:#777;
-    margin:7px;
-    font-size:11px;
-}
-
-
-/* Alert */
-
-.alert{
-    background:#fff3e0;
-    color:#e65100;
-    padding:9px;
-    border-radius:25px;
-    font-size:11px;
-    font-weight:bold;
-    margin:13px 0;
-}
-
-
-/* Features */
-
-.feature{
-    background:white;
-    padding:11px;
-    margin:7px 0;
-    border-radius:10px;
-
-    text-align:left;
-
-    display:flex;
-    gap:9px;
-    align-items:center;
-
-    box-shadow:0 2px 6px #eee;
-
-    font-size:12px;
-}
-
-.icon{
-    font-size:18px;
-}
-
-
-/* Footer */
-
-.ads{
-    margin-top:22px;
-    padding:13px;
-    border-top:1px solid #ddd;
-    font-size:11px;
-    color:#777;
-}
-
-.ads a{
-    color:#0066ff;
-    font-weight:bold;
-    text-decoration:none;
-}
-
-.disclaimer{
-    margin-top:14px;
-    font-size:9px;
-    color:#999;
-    line-height:1.4;
-}
-
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#eac779}
+body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at top,#194b35 0%,transparent 48%),linear-gradient(160deg,#081e15,#030b08);color:#fff;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:12px}
+.card{width:100%;max-width:420px;padding:clamp(18px,3vh,28px) 18px;text-align:center;border:1px solid #eac77940;border-radius:26px;background:linear-gradient(150deg,#112c22,#081710);box-shadow:0 15px 60px #0005}
+.top-line{width:70px;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 16px}
+.logo{width:100px;height:100px;margin:0 auto 14px;border:3px solid var(--gold);border-radius:50%;overflow:hidden;background:#153b2a;box-shadow:0 0 25px #eac77935;display:grid;place-items:center}
+.logo img{width:100%;height:100%;object-fit:cover}
+.logo span{font-size:32px;font-weight:900;color:var(--gold)}
+.eyebrow{font-size:9px;letter-spacing:2px;color:var(--gold);font-weight:700;margin-bottom:8px}
+h1{font-size:clamp(26px,7vw,34px);line-height:1.06;font-weight:900;letter-spacing:-.7px}
+h1 span{display:block;color:var(--gold);margin-top:4px}
+.separator{width:45px;height:1px;background:var(--gold);opacity:.5;margin:14px auto}
+.tagline{font-size:clamp(17px,4.5vw,20px);line-height:1.4;color:#f7e8c5;font-weight:700;margin-bottom:8px}
+.description{color:#c3d3ca;font-size:13px;line-height:1.6;max-width:330px;margin:auto}
+.features{display:grid;gap:7px;margin:18px 0;text-align:left}
+.feature{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #ffffff12;background:#ffffff06;border-radius:10px;font-size:13px;font-weight:600}
+.check{color:var(--gold);font-size:14px}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 8px;background:linear-gradient(110deg,#e2bb65,#f8dfa1,#e5bd69);color:#102017;text-decoration:none;border-radius:13px;font-size:clamp(13px,3.8vw,15px);font-weight:900;box-shadow:0 5px 25px #eac77935;transition:transform .15s}
+.cta:active{transform:scale(.98)}
+.cta svg{width:23px;height:23px;flex-shrink:0}
+.assurance{font-size:11px;color:#a6bcb2;margin-top:12px}
+.disclaimer{border-top:1px solid #ffffff12;padding-top:10px;margin-top:14px;color:#91a99c;font-size:10px;line-height:1.5}
+.advertised{margin-top:10px;font-size:11px;color:#a6bcb2}
+.advertised a{color:var(--gold);font-weight:700;text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.cta{transition:none}}
 </style>
-</head>
-
-<body>
-
-<div class="container">
-
-    <!-- Online -->
-
-    <div class="online">
-        <span class="dot"></span>
-        5,947 Traders Online Now
-    </div>
-
-
-    <!-- Profile -->
-
-    <div class="profile">
-
-        <img
-        src="https://i.ibb.co/s9Kyp6VM/mie-IKXj-Xd-QEw-QKa0qq-KXJ9-Lwt-GAZy-FAQKDc-Anj-Ryeoax4ms-YOFcp-Yd-Oyv-MZu-Hq-HGo-YHw-RIc-HQDv48yxx-G.jpg"alt="Logo">
-
-    </div>
-
-
-    <!-- Title -->
-
-    <h1>TRADE WITH MUNAAF/h1>
-
-    <div class="tag">
-        🏆 India's No.1 Stock Market Channel
-    </div>
-
-
-    <!-- Rating -->
-
-    <div class="rating">
-
-        ★★★★★
-
-        <br>
-
-        <small>
-            4.9/5 (2340 Reviews)
-        </small>
-
-    </div>
-
-
-    <!-- Button -->
-
-    <a
-    class="btn"
-    href="https://t.me/+OOphJK2kWmI5ODI1">
-
-        Join Free Telegram Channel →
-
-    </a>
-
-
-    <!-- Stats -->
-
-    <div class="stats">
-
-        <div class="card">
-
-            <div class="number">
-                50K+
-            </div>
-
-            Members
-
-        </div>
-
-
-        <div class="card">
-
-            <div class="number">
-                5+
-            </div>
-
-            Years
-
-        </div>
-
-
-        <div class="card">
-
-            <div class="number">
-                95%
-            </div>
-
-            Accuracy
-
-        </div>
-
-    </div>
-
-
-    <!-- Content -->
-
-    <div class="heading">
-
-        Get <span>FREE Daily Calls</span>
-
-        <br>
-
-        for NIFTY, BANKNIFTY & SENSEX
-
-    </div>
-
-
-    <div class="sub">
-
-        Join thousands of traders getting daily market analysis
-
-    </div>
-
-
-    <!-- Alert -->
-
-    <div class="alert">
-
-        🔥 Limited FREE Access Available
-
-    </div>
-
-
-    <!-- Features -->
-
-    <div class="feature">
-
-        <div class="icon">
-            📊
-        </div>
-
-        <div>
-            Daily Nifty & BankNifty Levels
-        </div>
-
-    </div>
-
-
-    <div class="feature">
-
-        <div class="icon">
-            🎓
-        </div>
-
-        <div>
-            Educational Market Analysis
-        </div>
-
-    </div>
-
-
-    <div class="feature">
-
-        <div class="icon">
-            👥
-        </div>
-
-        <div>
-            50,000+ Subscribers Community
-        </div>
-
-    </div>
-
-
-    <!-- Second Button -->
-
-    <a
-    class="btn"
-    href="https://t.me/+OOphJK2kWmI5ODI1">
-
-        Join Free Telegram Channel →
-
-    </a>
-
-
-    <!-- Disclaimer -->
-
-    <div class="disclaimer">
-
-        <strong>
-            Disclaimer:
-        </strong>
-
-        <br>
-
-        This channel is for educational purposes only.
-        Trading involves market risk.
-        Please consult your financial advisor before making investment decisions.
-
-    </div>
-
-
-    <!-- Footer -->
-
-    <div class="ads">
-
-        🔥 Powered by
-
-        <a href="https://telegram.me/+3XoqJNLxYHswNTc1">
-
-            ADBUILD AGENCY
-
-        </a>
-
-    </div>
-
-</div>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -512,5 +49,29 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1034278952450220&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+</head>
+<body>
+<main class="card">
+  <div class="top-line"></div>
+  <div class="logo">
+    <img src="https://i.ibb.co/s9Kyp6VM/mie-IKXj-Xd-QEw-QKa0qq-KXJ9-Lwt-GAZy-FAQKDc-Anj-Ryeoax4ms-YOFcp-Yd-Oyv-MZu-Hq-HGo-YHw-RIc-HQDv48yxx-G.jpg" alt="NIKHITA TELUGU TRADER" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+    <span hidden>SM</span>
+  </div>
+  <div class="eyebrow">KNOWLEDGE • DISCIPLINE • COMMUNITY</div>
+  <h1>TRADE WITH <span>MUNAAF</span></h1>
+  <div class="separator"></div>
+  <div class="tagline">Learn the market with knowledge, patience and understanding</div>
+   <div class="features">
+    <div class="feature"><span class="check">✦</span>Stock Market Education &amp; Awareness</div>
+    <div class="feature"><span class="check">✦</span>Daily Market Insights</div>
+    <div class="feature"><span class="check">✦</span>Risk Management &amp; Market Knowledge</div>
+  </div>
+  <a class="cta" href="https://t.me/+OOphJK2kWmI5ODI1" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.7 3.3 2.9 10.6c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.5c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-15.2c.3-1.3-.5-1.9-1.2-1.4ZM9.4 13.3l9.4-5.9c.5-.3.9-.1.5.2l-7.8 7-.3 3.4-1.8-4.7Z"/></svg>
+    JOIN TELEGRAM CHANNEL
+  </a>
+  <div class="disclaimer">Educational purposes only. Not investment advice. Financial markets involve risk. No guaranteed returns. No claim of Shariah compliance is made.</div>
+  <div class="advertised">Advertised By <a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank" rel="noopener">Adbuildagency</a></div>
+</main>
 </body>
 </html>
